@@ -1,5 +1,8 @@
 # Modern Smart Home UI
 
+> [!NOTE]
+> This is a finished tutorial project, archived and no longer maintained. You're free to use the code.
+
 > A clean, modern smart home interface built with Flutter — toggle devices, view status, and control your home with smooth animations.
 
 ![Screenshot](https://user-images.githubusercontent.com/29016489/200977277-210b239c-fd92-435e-ad99-0cccd6035afd.JPG)
